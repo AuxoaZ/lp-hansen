@@ -133,7 +133,10 @@ export default function Footer() {
         </div>
 
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-400 gap-4">
-          <p>{footer.copyrightText}</p>
+          <div className="flex flex-col gap-1">
+<p>{footer.copyrightText}</p>
+<p>In collaboration with <a href="https://vinbeeworks.com" target="_blank" rel="noopener noreferrer" className="hover:underline">Vinbee</a>.</p>
+</div>
           {/* <div className="flex items-center gap-4">
             <Link href="/admin" className="hover:text-[#dbae6b] transition-colors">
               Admin CMS Panel
